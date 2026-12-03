@@ -1,0 +1,28 @@
+# Compiled binaries and test executables
+vmtrace
+short-loop
+
+# Object, dependency, and assembly outputs
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.out
+
+# CMake generated files and build directories
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+Testing/
+*.cmake
+compile_commands.json
+
+# Temporary test outputs and logs
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
